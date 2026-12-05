@@ -22,7 +22,7 @@
             # Renovate bumps the version; the release-hashes workflow then
             # updates the hashes.
             # renovate: datasource=github-releases depName=pyrefly-org/pyrefly
-            version = "1.5.0";
+            version = "1.5.2";
             assets = {
               x86_64-linux = {
                 name = "linux-x86_64-musl";
