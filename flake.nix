@@ -26,19 +26,19 @@
             assets = {
               x86_64-linux = {
                 name = "linux-x86_64-musl";
-                hash = "sha256-tcAcOf0InLH0W5t1U9Hb/SFkSyPKVyHhbynDJjFlnuE=";
+                hash = "sha256-iZwALQaP3H7qCM6LN22EIGhjYGnci51fBlgpC7uAAzM=";
               };
               aarch64-linux = {
                 name = "linux-arm64-musl";
-                hash = "sha256-DbrsoA0IIYnrVkH7eH/xHsSX8xBlH9DyvETta7QkKcM=";
+                hash = "sha256-GoOr85a5EJN4oYhHFL3YyL5BNsrnyWrT9xQwcCNVKj0=";
               };
               x86_64-darwin = {
                 name = "macos-x86_64";
-                hash = "sha256-wtAPfaN1UZmzwKdYlEwS+WD3P2x4kaDtTmAv442YaMU=";
+                hash = "sha256-6NYuPto2SI1D8aYAehO6V9w2x2JdZ0m56p5li1dQiUg=";
               };
               aarch64-darwin = {
                 name = "macos-arm64";
-                hash = "sha256-yGN/2O+Fn6y+cKZHznf6grJjlNSbXzfAJG+yK3tbJl4=";
+                hash = "sha256-QwUrQcn00+E/2LR1C7XL5c8tIyyQdp1W60J/PgiQN5o=";
               };
             };
             asset = assets.${system};
