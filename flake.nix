@@ -63,11 +63,11 @@
             assets = {
               x86_64-linux = {
                 name = "x86_64-unknown-linux-musl";
-                hash = "sha256-WMz18XkrilqI0BvJEOoTGos9tKMZoXrV+tdeCEWj4nE=";
+                hash = "sha256-kxLYGmT8hBN/Ta3NcVnb5dZGq7XR1Amn88Wjui9u7Ts=";
               };
               aarch64-linux = {
                 name = "aarch64-unknown-linux-musl";
-                hash = "sha256-N/u3xbxmz5nBKqiBlJ0hYYHiAd7ESXcsQynlZIfWEXk=";
+                hash = "sha256-6rZ1aQO/uvJwFQZO+mLPZzZmgkr5DK4Jn1ujCQBf0TM=";
               };
             };
             asset = assets.${system};
