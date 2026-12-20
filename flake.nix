@@ -59,15 +59,15 @@
         uv =
           let
             # renovate: datasource=github-releases depName=astral-sh/uv
-            version = "0.13.9";
+            version = "0.14.0";
             assets = {
               x86_64-linux = {
                 name = "x86_64-unknown-linux-musl";
-                hash = "sha256-WMz18XkrilqI0BvJEOoTGos9tKMZoXrV+tdeCEWj4nE=";
+                hash = "sha256-+upvekS+IIsQigNWqInK0CSR5ViSAnbIYiz4ydLKygg=";
               };
               aarch64-linux = {
                 name = "aarch64-unknown-linux-musl";
-                hash = "sha256-N/u3xbxmz5nBKqiBlJ0hYYHiAd7ESXcsQynlZIfWEXk=";
+                hash = "sha256-sub9XJgQx6UQhQwj1TtnPEbDjL34jCDCCk4vL8xsaZw=";
               };
             };
             asset = assets.${system};
